@@ -1,5 +1,5 @@
 # Contents
 - [Home](Home)
-- [List](ListSummary)
+- [Overview of List](ListSummary)
   - [ListNode](ListNode)
   - [List](List)
