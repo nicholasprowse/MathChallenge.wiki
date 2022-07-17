@@ -2,7 +2,7 @@ The goal of this project is to create a library of basic math functions using ab
 This means even primitive types and arrays are forbidden, as are all operators, except reference equality (`===`). Arrays are also not allowed, 
 so collections must be built from scratch without any preexisting functionalty.
 
-## Rules:
+## Rules
   - No types are allows except the ones I define. This excludes everything, even primitive types. There are two exceptions to this 
     - The `toString` method is allowed to use `Char` and `String` internally, and is allowed to return a `String`. `toString` is only allowed to 
     be called from other `toString` methods, or when printing an object
